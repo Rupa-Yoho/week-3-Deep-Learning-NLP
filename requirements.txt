@@ -1,0 +1,11 @@
+numpy
+scikit-learn
+matplotlib
+pandas
+torch
+transformers
+gensim
+fastapi
+uvicorn
+httpx
+accelerate

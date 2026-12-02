@@ -1,0 +1,6 @@
+.env
+.venv
+*.pt
+task4/model_out/
+task4/trainer_runs/
+__pycache__/
