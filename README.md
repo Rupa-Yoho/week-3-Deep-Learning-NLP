@@ -26,6 +26,8 @@ Synthetic dataset of 420 feedback texts (so scores are optimistic). TF-IDF + Log
 
 DistilBERT is more accurate but far slower. The data is small and synthetic, so 0.988 is probably optimistic.
 
+Fine-tuning was run in Google Colab (see `task4/Task4_finetune.ipynb`). The free GPU was not available at the time, so it ran on Colab's CPU (122.71 s for 3 epochs). The saved model was then downloaded and served locally with FastAPI.
+
 **API:** `POST /predict` returns `{"label", "confidence"}`, for example `positive`, 0.8951 (200). Empty text returns 422. Screenshots: `api_response_200.png`, `api_response_text.png`.
 
 **BERT vs GPT:**
